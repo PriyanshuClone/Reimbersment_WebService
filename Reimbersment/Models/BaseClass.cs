@@ -1,0 +1,10 @@
+﻿namespace Reimbersment.Models
+{
+    public class BaseClass
+    {
+        public DateTime CreatedDate { get; set; } = DateTime.UtcNow;
+        public DateTime ModifiedDate { get; set; } = DateTime.UtcNow;
+        public String CreatedBy { get; set; }
+        public String ModifiedBy { get; set; }
+    }
+}
